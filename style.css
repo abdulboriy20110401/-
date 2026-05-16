@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+   color: white;
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 129px;
+    padding: 72px 0 98px;
+    color: white;
+    font-weight: 500;
+    font-size: 24px;
+}
+li:hover{
+    border-bottom: 1px solid rgb(255, 255, 255);
+  
+    
+}
+header{
+    background-image: url(./images/Travel\ Time\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.paragraf-1{
+    display: flex;
+    justify-content: center;
+   font-weight: 700;
+   font-size: 80px;
+}
+.paragraf-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 275;
+    font-size: 24px;
+   width: 760px;
+    text-align: center;
+ padding: 15px 0 369px;
+ margin: 0 auto;
+}
+.button-1{
+    background-color: #00B43D;
+    border: 1px solid transparent;
+    padding: 16px 71px;
+    font-weight: 400;
+    font-size: 20px;
+    border-radius: 10px;
+    margin: 0 auto 332px;
+    cursor: pointer;
+}
+.div-1{
+    display: flex;
+    justify-content: center;
+}
+.paragraf-3{
+    display: flex;
+    font-weight: 500;
+    font-size: 40px;
+    justify-content: center;
+    padding: 100px 0 54px;
+}
+main{
+    background-image: url(./images/Travel\ Time\ \(3\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.cards{
+    display: flex;
+    gap: 30px;
+    padding-bottom: 172px;
+}
+.card-1{
+    width: 350px;
+    background-color: #58585880;
+
+}
+.card-1:hover{
+    transform: scale(1.1);
+    transition: ease-in-out 0.3s;
+}
+.paragraf-4{
+    font-weight: 500;
+    font-size: 32px;
+    padding: 0 0 0 24px;
+}
+.img-1{
+    border-radius: 10px;
+    padding: 35px 35px 18px;
+}
+.container{
+    max-width: 80%;
+    margin: 0 auto;
+}
+.paragraf-5{
+padding: 7px 0 38px 24px;
+width: 240px;
+}
+.button-2{
+    background-color: #4E4E4E73;
+    padding: 7px 20px;
+    border: 1px solid transparent;
+}
+.div-2{
+    display: flex;
+    justify-content: end;
+    margin: 0 35px 24px 0;
+}
